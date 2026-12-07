@@ -14,6 +14,6 @@ test('Facebook Login', async({page}) =>{
     await page.getByLabel('Password').fill('Kaposh08241987')
     await page.waitForTimeout(3000);
 
-    await page.getByLabel('Log In').click();
+    await page.getByRole('button', {name: 'Log In'}).click();
     await page.waitForTimeout(3000);
 })
